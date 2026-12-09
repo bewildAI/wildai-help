@@ -2,9 +2,14 @@
 
 > 独立中文订阅教程站，非 OpenAI / Anthropic 官方。推荐入口携带邀请码 AIG。
 
-更新日期：2026-11-18。基础指南核查公开页面，专题文章按提供稿件发布。价格和售后以 WildAI 订单页为准。未验证登录后付款交付流程。
+更新日期：2026-12-09。基础指南核查公开页面，专题文章按提供稿件发布。价格和售后以 WildAI 订单页为准。未验证登录后付款交付流程。
 
 ## 教程
+- [ChatGPT 怎么充值？国内 Plus 会员开通与代充指南](https://wildai.help/guides/chatgpt-plus-recharge-guide/): ChatGPT 怎么充值？本文讲清国内开通 ChatGPT Plus 的三种方式：官网信用卡、App Store 内购和代充，对比各自的门槛、费用和风险，帮你选到适合自己的充值方法。
+- [ChatGPT Plus 充值多少钱？官方订阅价与代充费用怎么比较](https://wildai.help/guides/chatgpt-plus-recharge-price/): ChatGPT Plus 充值多少钱？官方月费 20 美元，但税费、汇率和手续费会让实际花费更高。本文拆解官方订阅和代充的真实成本，教你看懂 ChatGPT 充值价格再下单。
+- [ChatGPT 代充和购买成品号有什么区别？账号归属与售后说明](https://wildai.help/guides/chatgpt-recharge-vs-buying-account/): ChatGPT 代充和成品号的区别在于账号归谁：代充是把会员充到你自己的账号，成品号是买别人注册好的账号。本文对比两者的归属、隐私、风险和售后，帮你避开常见的坑。
+- [ChatGPT Plus 到期怎么续费？不同订阅渠道的处理方法](https://wildai.help/guides/chatgpt-plus-renewal/): ChatGPT Plus 到期怎么续费？续费方法取决于你当初从哪个渠道订阅：官网信用卡、应用商店还是代充。本文分渠道讲清 ChatGPT 续费步骤、扣费失败的原因和处理办法。
+- [ChatGPT Plus 怎么取消自动续费？各渠道操作步骤](https://wildai.help/guides/cancel-chatgpt-plus-auto-renewal/): ChatGPT Plus 怎么取消自动续费？在哪订阅的就要在哪取消。本文分网页、iPhone、安卓和代充四种情况讲清取消步骤，以及取消后会员还能用多久、能不能退款。
 - [WildAI Claude 续费失败怎么办？有效订阅、Overdue 账单与订单排查](https://wildai.help/guides/wildai-claude-renewal-failed/): 核对付款、原订单、Claude 有效订阅和 Overdue 账单，按订单状态处理续费失败。
 - [WildAI Gemini 怎么续费？提前续费、自动续订和升档说明](https://wildai.help/guides/wildai-gemini-renewal/): 核对原订单和 Google 账号，查看 Gemini 续订、异常订单、升档和登录报错处理方法。
 - [WildAI 官网是哪个？BeWild.ai 登录、订阅与客服入口](https://wildai.help/guides/wildai-official-site/): 汇总 WildAI 官网、登录、订阅、订单和客服入口，并说明首次注册、套餐选择、付款与会员核验步骤。
