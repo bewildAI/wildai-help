@@ -2,10 +2,9 @@
 
 > 独立中文订阅教程站，非 OpenAI / Anthropic 官方。推荐入口携带邀请码 AIG。
 
-更新日期：2026-12-23。基础指南核查公开页面，专题文章按提供稿件发布。价格和售后以 WildAI 订单页为准。未验证登录后付款交付流程。
+更新日期：2026-12-15。基础指南核查公开页面，专题文章按提供稿件发布。价格和售后以 WildAI 订单页为准。未验证登录后付款交付流程。
 
 ## 教程
-- [Google AI Pro 黑五年卡为什么被退款？五折还能恢复吗？](https://wildai.help/guides/google-ai-pro-black-friday-refund/): 黑五花 99.99 美元订阅 Google AI Pro，用了 28 天却收到 92.32 美元退款通知。我们核对了 52 个账号的反馈，整理了 Gemini 订阅被取消的可能原因、退款查询和优惠复核方法。
 - [GPT-6.3 Astra 使用额度是多少？Plus、Pro 限制及 3 倍额度实测](https://wildai.help/guides/gpt-6-3-astra-usage-limits/): GPT 6.3 额度是多少？对比 Plus 和 Pro 的使用限制、Codex 每 5 小时消息数和周额度刷新时间，结合 Reddit 与 LINUX DO 用户实测，看懂 3 倍额度和 520 美元的算法。
 - [国内如何使用 GPT-6.3 Astra？五种方法合集！](https://wildai.help/guides/gpt-6-3-astra/): GPT 6.3 怎么用？从 ChatGPT 工作和 Codex 的模型切换，到 Plus 订阅、官方 API、合租账号和第三方中转，比较五种方式的费用、使用限制和风险。
 - [ChatGPT 怎么充值？国内 Plus 会员开通与代充指南](https://wildai.help/guides/chatgpt-plus-recharge-guide/): ChatGPT 怎么充值？本文讲清国内开通 ChatGPT Plus 的三种方式：官网信用卡、App Store 内购和代充，对比各自的门槛、费用和风险，帮你选到适合自己的充值方法。
