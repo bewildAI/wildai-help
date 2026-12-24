@@ -5,6 +5,7 @@
 更新日期：2026-12-15。基础指南核查公开页面，专题文章按提供稿件发布。价格和售后以 WildAI 订单页为准。未验证登录后付款交付流程。
 
 ## 教程
+- [Opus 5.6 国内怎么用？Claude Opus 5.6 国内 5 种使用方法、入口与价格对比](https://wildai.help/guides/claude-opus-5-6-china/): Claude Opus 5.6 国内怎么用？本文整理 5 种实操途径：美区苹果礼品卡开通 Claude 官方订阅、2233.ai 共享账号日卡体验、Claude Code 国内中转站配置、OpenRouter（支持支付宝）与 GPTsAPI 接口调用，以及 Cursor（现 Grok Build）编辑器集成，附最新价格与防封号避坑说明。
 - [GPT-6.3 Astra 使用额度是多少？Plus、Pro 限制及 3 倍额度实测](https://wildai.help/guides/gpt-6-3-astra-usage-limits/): GPT 6.3 额度是多少？对比 Plus 和 Pro 的使用限制、Codex 每 5 小时消息数和周额度刷新时间，结合 Reddit 与 LINUX DO 用户实测，看懂 3 倍额度和 520 美元的算法。
 - [国内如何使用 GPT-6.3 Astra？五种方法合集！](https://wildai.help/guides/gpt-6-3-astra/): GPT 6.3 怎么用？从 ChatGPT 工作和 Codex 的模型切换，到 Plus 订阅、官方 API、合租账号和第三方中转，比较五种方式的费用、使用限制和风险。
 - [ChatGPT 怎么充值？国内 Plus 会员开通与代充指南](https://wildai.help/guides/chatgpt-plus-recharge-guide/): ChatGPT 怎么充值？本文讲清国内开通 ChatGPT Plus 的三种方式：官网信用卡、App Store 内购和代充，对比各自的门槛、费用和风险，帮你选到适合自己的充值方法。
